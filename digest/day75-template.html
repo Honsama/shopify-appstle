@@ -92,14 +92,15 @@
       </td></tr>
 
       <!-- The other two continuation doors -->
+      {% if vote_open %}<!-- swap retired 2026-12-09 (Ricky): card shows only while the vote is open -->
       <tr><td style="padding:18px 0 0;">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#fff7ea;border:1px solid #e8d5b5;border-radius:12px;">
           <tr><td style="padding:14px 18px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#35221b;line-height:1.6;">
-            {% if swap_open %}<strong>The swap window is open until the 20th.</strong> Trade{% else %}<strong>Rather not pay?</strong> From the 17th to the 20th you can trade{% endif %} next month's featured pick for the next volume of any series from a past box, free. <a href="https://honsama.com/pages/swap" style="color:#821e1d;">Swap my box →</a>
-            {% if vote_open %}<br>Your vote picks next month's Spotlight — open through the 14th. <a href="https://honsama.com/r/vote" style="color:#821e1d;">Vote →</a>{% endif %}
+                        Your vote picks next month's Spotlight — open through the 14th. <a href="https://honsama.com/r/vote" style="color:#821e1d;">Vote →</a>
           </td></tr>
         </table>
       </td></tr>
+      {% endif %}
 
       <!-- Footer -->
       <tr><td align="center" style="padding:26px 20px 0;font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#b09a88;line-height:1.6;">
