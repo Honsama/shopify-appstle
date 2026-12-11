@@ -1,5 +1,5 @@
 @echo off
-rem Lucky bag December 2026 sends, run by Windows scheduled tasks on the dev PC (Mac offline, Ricky 2026-12-10).
+rem Lucky bag December 2026 sends (dev PC, Mac offline). Fallback only: the Dec 17 Claude task runs "open" if the winner email is blocked; Dec 19 sends via send-list.js directly.
 rem   send.cmd open      Dec 17 09:00  "Lucky bags are back (until Sunday)"
 rem   send.cmd lastcall  Dec 19 09:15  "Lucky bags close Sunday night"
 rem Goes to every active subscriber with marketing consent. list-state.json stops repeats per campaign.
